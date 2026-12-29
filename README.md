@@ -4,7 +4,7 @@ An Astro static site, deployed to a Cloudflare Worker by GitHub Actions,
 gated by HTTP Basic Auth out of the box.
 
 **Live demo:** [cftemplate.ossforge.dev](https://cftemplate.ossforge.dev) —
-login `cftemplate` / `Demo-f6b3dbb3545785f7`. It's a throwaway demo credential for
+login `cftemplate` / `Demo-c307d1b96812fe8b`. It's a throwaway demo credential for
 this one Worker's static content, not an account credential of any kind —
 publishing it here is safe.
 
